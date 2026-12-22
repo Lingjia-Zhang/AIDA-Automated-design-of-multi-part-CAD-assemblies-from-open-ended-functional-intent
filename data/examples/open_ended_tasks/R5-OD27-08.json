@@ -1,0 +1,81 @@
+{
+  "case_id": "R5-OD27-08",
+  "language": "en",
+  "title": "Tabletop football game",
+  "raw_brief": "Design a tabletop football game for two opposing players. Each player should independently control players on the field to strike a ball, while the playing and operating spaces do not conflict.",
+  "scene": {
+    "design_bounds_mm": [
+      [
+        -450,
+        -350,
+        0
+      ],
+      [
+        450,
+        350,
+        250
+      ]
+    ],
+    "entities": [
+      {
+        "id": "field",
+        "kind": "zone",
+        "size_mm": [
+          600,
+          350,
+          1
+        ],
+        "placement": "fixed",
+        "center_mm": [
+          0,
+          0,
+          0.5
+        ]
+      },
+      {
+        "id": "ball",
+        "kind": "sphere",
+        "diameter_mm": 25,
+        "placement": "supplied_unplaced",
+        "center_mm": null
+      },
+      {
+        "id": "operator_A",
+        "kind": "zone",
+        "size_mm": [
+          900,
+          250,
+          400
+        ],
+        "placement": "fixed",
+        "center_mm": [
+          0,
+          -475,
+          200
+        ]
+      },
+      {
+        "id": "operator_B",
+        "kind": "zone",
+        "size_mm": [
+          900,
+          250,
+          400
+        ],
+        "placement": "fixed",
+        "center_mm": [
+          0,
+          475,
+          200
+        ]
+      }
+    ],
+    "units": "mm",
+    "coordinate_system": "Right-handed; +X right, +Y back, +Z up. World XY is the ground/table datum unless stated otherwise."
+  },
+  "facts": [
+    "Replace the ball proxy by a sphere of diameter 25; the field is the rectangle X [-300,300], Y [-175,175] at Z=0.",
+    "One human player stands on each +/-Y side. Goals may be at the +/-X ends; goal clear openings must admit the ball.",
+    "The moving product must stay in the design bounds; human hand sweeps may enter their respective operator zones."
+  ]
+}

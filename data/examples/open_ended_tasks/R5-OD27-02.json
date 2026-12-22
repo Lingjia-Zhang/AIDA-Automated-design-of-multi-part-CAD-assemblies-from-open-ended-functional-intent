@@ -1,0 +1,39 @@
+{
+  "case_id": "R5-OD27-02",
+  "language": "en",
+  "title": "Rotating desktop display",
+  "raw_brief": "Design a desktop display stand for the supplied object. I want to turn the display to face any horizontal direction while the object remains supported.",
+  "scene": {
+    "design_bounds_mm": [
+      [
+        -90,
+        -90,
+        0
+      ],
+      [
+        90,
+        90,
+        60
+      ]
+    ],
+    "entities": [
+      {
+        "id": "display_object",
+        "kind": "box",
+        "size_mm": [
+          100,
+          100,
+          120
+        ],
+        "placement": "supplied_unplaced",
+        "center_mm": null
+      }
+    ],
+    "units": "mm",
+    "coordinate_system": "Right-handed; +X right, +Y back, +Z up. World XY is the ground/table datum unless stated otherwise."
+  },
+  "facts": [
+    "The bounds constrain the stand only; the supplied display object may extend above them.",
+    "The display object turns with the moving display surface. A complete 360-degree turn is required; no motor is required."
+  ]
+}

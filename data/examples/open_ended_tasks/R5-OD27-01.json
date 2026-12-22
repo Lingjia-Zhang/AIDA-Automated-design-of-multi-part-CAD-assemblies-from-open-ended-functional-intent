@@ -1,0 +1,61 @@
+{
+  "case_id": "R5-OD27-01",
+  "language": "en",
+  "title": "Removable-lid component box",
+  "raw_brief": "Design a desktop box for the supplied small electronic components. I want to put the components away and repeatedly remove and replace its lid. Decide the internal organization and construction.",
+  "scene": {
+    "design_bounds_mm": [
+      [
+        -110,
+        -80,
+        0
+      ],
+      [
+        110,
+        80,
+        80
+      ]
+    ],
+    "entities": [
+      {
+        "id": "small_component",
+        "kind": "box",
+        "size_mm": [
+          20,
+          10,
+          5
+        ],
+        "placement": "supplied_unplaced",
+        "center_mm": null
+      },
+      {
+        "id": "medium_component",
+        "kind": "box",
+        "size_mm": [
+          30,
+          20,
+          10
+        ],
+        "placement": "supplied_unplaced",
+        "center_mm": null
+      },
+      {
+        "id": "large_component",
+        "kind": "box",
+        "size_mm": [
+          40,
+          30,
+          15
+        ],
+        "placement": "supplied_unplaced",
+        "center_mm": null
+      }
+    ],
+    "units": "mm",
+    "coordinate_system": "Right-handed; +X right, +Y back, +Z up. World XY is the ground/table datum unless stated otherwise."
+  },
+  "facts": [
+    "Quantities: 12 small, 4 medium and 2 large rigid components. Choose the internal organization.",
+    "All items must fit simultaneously; the design bounds include the closed, loaded product."
+  ]
+}

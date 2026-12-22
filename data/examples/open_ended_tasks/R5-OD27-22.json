@@ -1,0 +1,96 @@
+{
+  "case_id": "R5-OD27-22",
+  "language": "en",
+  "title": "Independent charging access at a shared desk",
+  "raw_brief": "Two people share a desk and their charging leads get mixed together. Each person should be able to connect and use their device without disturbing the other person's lead.",
+  "scene": {
+    "design_bounds_mm": [
+      [
+        -600,
+        -300,
+        0
+      ],
+      [
+        600,
+        300,
+        150
+      ]
+    ],
+    "entities": [
+      {
+        "id": "desk",
+        "kind": "box",
+        "size_mm": [
+          1200,
+          600,
+          25
+        ],
+        "placement": "fixed",
+        "center_mm": [
+          0,
+          0,
+          -12.5
+        ]
+      },
+      {
+        "id": "plug_A",
+        "kind": "box",
+        "size_mm": [
+          15,
+          10,
+          8
+        ],
+        "placement": "supplied_unplaced",
+        "center_mm": null
+      },
+      {
+        "id": "plug_B",
+        "kind": "box",
+        "size_mm": [
+          15,
+          10,
+          8
+        ],
+        "placement": "supplied_unplaced",
+        "center_mm": null
+      },
+      {
+        "id": "service_A",
+        "kind": "zone",
+        "size_mm": [
+          200,
+          150,
+          40
+        ],
+        "placement": "fixed",
+        "center_mm": [
+          -300,
+          -150,
+          30
+        ]
+      },
+      {
+        "id": "service_B",
+        "kind": "zone",
+        "size_mm": [
+          200,
+          150,
+          40
+        ],
+        "placement": "fixed",
+        "center_mm": [
+          300,
+          -150,
+          30
+        ]
+      }
+    ],
+    "units": "mm",
+    "coordinate_system": "Right-handed; +X right, +Y back, +Z up. World XY is the ground/table datum unless stated otherwise."
+  },
+  "facts": [
+    "Cable fixed endpoints: A (-400,250,20), B (400,250,20). Each cable is 1000 long and diameter 4; benchmark minimum centerline bend radius 20.",
+    "Each person uses their device within the corresponding supplied service zone. Their lead should remain accessible there without disturbing the other lead.",
+    "Cable slack is allowed. Use the supplied cable lengths and bend limits; choose routing and organization."
+  ]
+}
